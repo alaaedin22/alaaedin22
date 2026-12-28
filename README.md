@@ -1,8 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36942282/README.md)
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/bits-dark.svg">
-  <img src="assets/bits-light.svg" width="100%" alt="Alaa, written in ones and zeros">
-</picture>
+
 
 # Alaa Morsi — AI / ML engineer<picture>
   <source media="(prefers-color-scheme: dark)" srcset="bits-dark.svg">
